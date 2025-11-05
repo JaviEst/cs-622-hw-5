@@ -5,3 +5,5 @@ JavaProjectTemplate.iml
 .vscode/
 api_data.json
 search-history.txt
+.github/
+.env

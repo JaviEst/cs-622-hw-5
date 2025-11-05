@@ -6,7 +6,10 @@
 | Course       | Fall                            |
 | Homework #   | 5                               |
 
-# Homework Overview - TODO
+# Homework Overview
+
+A simple application which runs a few crud relational and non relational operations against a postgres and mongo dbs respectively. The program showcases how to connect to both a relational and non relational as well as perform sql and non sql statements using Java.
+
 
 # GitHub Repository Link:
 https://github.com/JaviEst/cs-622-hw-4
@@ -21,7 +24,7 @@ mvn clean compile
 
 Once the above is successfully ran, you can run the program by running the following command:
 ```bash
-java -cp target/classes Main
+mvn exec:java 
 ```
 
 
